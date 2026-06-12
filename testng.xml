@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Rest Assured Practice Suite" verbose="1" parallel="none">
+
+    <test name="01 - GET Requests">
+        <classes><class name="tests.GetRequestTests"/></classes>
+    </test>
+
+    <test name="02 - POST PUT PATCH DELETE">
+        <classes><class name="tests.PostPutPatchDeleteTests"/></classes>
+    </test>
+
+    <test name="03 - Request and Response Specifications">
+        <classes><class name="tests.RequestSpecificationTests"/></classes>
+    </test>
+
+    <test name="04 - Headers and Cookies">
+        <classes><class name="tests.HeadersAndCookiesTests"/></classes>
+    </test>
+
+    <test name="05 - Authentication">
+        <classes><class name="tests.AuthenticationTests"/></classes>
+    </test>
+
+    <test name="06 - Response Validation">
+        <classes><class name="tests.ResponseValidationTests"/></classes>
+    </test>
+
+    <test name="07 - JsonPath">
+        <classes><class name="tests.JsonPathTests"/></classes>
+    </test>
+
+    <test name="08 - POJO Serialization">
+        <classes><class name="tests.PojoSerializationTests"/></classes>
+    </test>
+
+    <test name="09 - JSON Schema Validation">
+        <classes><class name="tests.JsonSchemaValidationTests"/></classes>
+    </test>
+
+    <test name="10 - Logging and Filters">
+        <classes><class name="tests.LoggingAndFilterTests"/></classes>
+    </test>
+
+    <test name="11 - Query and Form Params">
+        <classes><class name="tests.QueryAndFormParamTests"/></classes>
+    </test>
+
+    <test name="12 - Chained Requests">
+        <classes><class name="tests.ChainedRequestsTests"/></classes>
+    </test>
+
+    <test name="13 - Relaxed HTTPS">
+        <classes><class name="tests.RelaxedHttpsTests"/></classes>
+    </test>
+
+</suite>

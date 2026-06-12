@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="59" passed="59" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-12T22:00:18 IST" name="Rest Assured Practice Suite" finished-at="2026-06-12T22:00:41 IST" duration-ms="22621">
+    <groups>
+    </groups>
+    <test started-at="2026-06-12T22:00:18 IST" name="01 - GET Requests" finished-at="2026-06-12T22:00:20 IST" duration-ms="1837">
+      <class name="tests.GetRequestTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.GetRequestTests@659499f1]" started-at="2026-06-12T22:00:18 IST" name="setUp" finished-at="2026-06-12T22:00:18 IST" duration-ms="326" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testExtractResponseAndAssert()[pri:0, instance:tests.GetRequestTests@659499f1]" started-at="2026-06-12T22:00:18 IST" name="testExtractResponseAndAssert" finished-at="2026-06-12T22:00:19 IST" duration-ms="862" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testExtractResponseAndAssert -->
+        <test-method signature="testExtractSingleFieldFromChain()[pri:0, instance:tests.GetRequestTests@659499f1]" started-at="2026-06-12T22:00:19 IST" name="testExtractSingleFieldFromChain" finished-at="2026-06-12T22:00:19 IST" duration-ms="134" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testExtractSingleFieldFromChain -->
+        <test-method signature="testGetAllPosts()[pri:0, instance:tests.GetRequestTests@659499f1]" started-at="2026-06-12T22:00:19 IST" name="testGetAllPosts" finished-at="2026-06-12T22:00:20 IST" duration-ms="188" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetAllPosts -->
+        <test-method signature="testGetCommentsByQueryParam()[pri:0, instance:tests.GetRequestTests@659499f1]" started-at="2026-06-12T22:00:20 IST" name="testGetCommentsByQueryParam" finished-at="2026-06-12T22:00:20 IST" duration-ms="156" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetCommentsByQueryParam -->
+        <test-method signature="testGetPostByPathParam()[pri:0, instance:tests.GetRequestTests@659499f1]" started-at="2026-06-12T22:00:20 IST" name="testGetPostByPathParam" finished-at="2026-06-12T22:00:20 IST" duration-ms="151" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetPostByPathParam -->
+      </class> <!-- tests.GetRequestTests -->
+    </test> <!-- 01 - GET Requests -->
+    <test started-at="2026-06-12T22:00:20 IST" name="02 - POST PUT PATCH DELETE" finished-at="2026-06-12T22:00:23 IST" duration-ms="3158">
+      <class name="tests.PostPutPatchDeleteTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PostPutPatchDeleteTests@20140db9]" started-at="2026-06-12T22:00:20 IST" name="setUp" finished-at="2026-06-12T22:00:20 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCreatePostWithMap()[pri:0, instance:tests.PostPutPatchDeleteTests@20140db9]" started-at="2026-06-12T22:00:20 IST" name="testCreatePostWithMap" finished-at="2026-06-12T22:00:21 IST" duration-ms="1019" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreatePostWithMap -->
+        <test-method signature="testCreatePostWithPojo()[pri:0, instance:tests.PostPutPatchDeleteTests@20140db9]" started-at="2026-06-12T22:00:21 IST" name="testCreatePostWithPojo" finished-at="2026-06-12T22:00:21 IST" duration-ms="387" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreatePostWithPojo -->
+        <test-method signature="testDeletePost()[pri:0, instance:tests.PostPutPatchDeleteTests@20140db9]" started-at="2026-06-12T22:00:21 IST" name="testDeletePost" finished-at="2026-06-12T22:00:22 IST" duration-ms="383" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeletePost -->
+        <test-method signature="testPartialUpdateWithPatch()[pri:0, instance:tests.PostPutPatchDeleteTests@20140db9]" started-at="2026-06-12T22:00:22 IST" name="testPartialUpdateWithPatch" finished-at="2026-06-12T22:00:22 IST" duration-ms="387" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPartialUpdateWithPatch -->
+        <test-method signature="testUpdatePostWithPut()[pri:0, instance:tests.PostPutPatchDeleteTests@20140db9]" started-at="2026-06-12T22:00:22 IST" name="testUpdatePostWithPut" finished-at="2026-06-12T22:00:23 IST" duration-ms="981" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdatePostWithPut -->
+      </class> <!-- tests.PostPutPatchDeleteTests -->
+    </test> <!-- 02 - POST PUT PATCH DELETE -->
+    <test started-at="2026-06-12T22:00:23 IST" name="03 - Request and Response Specifications" finished-at="2026-06-12T22:00:24 IST" duration-ms="544">
+      <class name="tests.RequestSpecificationTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.RequestSpecificationTests@71ba6d4e]" started-at="2026-06-12T22:00:23 IST" name="setUp" finished-at="2026-06-12T22:00:23 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testBothSpecsTogether()[pri:0, instance:tests.RequestSpecificationTests@71ba6d4e]" started-at="2026-06-12T22:00:23 IST" name="testBothSpecsTogether" finished-at="2026-06-12T22:00:23 IST" duration-ms="287" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBothSpecsTogether -->
+        <test-method signature="testCustomRequestSpec()[pri:0, instance:tests.RequestSpecificationTests@71ba6d4e]" started-at="2026-06-12T22:00:23 IST" name="testCustomRequestSpec" finished-at="2026-06-12T22:00:24 IST" duration-ms="125" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCustomRequestSpec -->
+        <test-method signature="testCustomResponseSpec()[pri:0, instance:tests.RequestSpecificationTests@71ba6d4e]" started-at="2026-06-12T22:00:24 IST" name="testCustomResponseSpec" finished-at="2026-06-12T22:00:24 IST" duration-ms="131" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCustomResponseSpec -->
+      </class> <!-- tests.RequestSpecificationTests -->
+    </test> <!-- 03 - Request and Response Specifications -->
+    <test started-at="2026-06-12T22:00:24 IST" name="04 - Headers and Cookies" finished-at="2026-06-12T22:00:24 IST" duration-ms="664">
+      <class name="tests.HeadersAndCookiesTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.HeadersAndCookiesTests@f0c8a99]" started-at="2026-06-12T22:00:24 IST" name="setUp" finished-at="2026-06-12T22:00:24 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testAddRequestHeaders()[pri:0, instance:tests.HeadersAndCookiesTests@f0c8a99]" started-at="2026-06-12T22:00:24 IST" name="testAddRequestHeaders" finished-at="2026-06-12T22:00:24 IST" duration-ms="116" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddRequestHeaders -->
+        <test-method signature="testAssertResponseHeaders()[pri:0, instance:tests.HeadersAndCookiesTests@f0c8a99]" started-at="2026-06-12T22:00:24 IST" name="testAssertResponseHeaders" finished-at="2026-06-12T22:00:24 IST" duration-ms="120" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAssertResponseHeaders -->
+        <test-method signature="testExtractResponseHeaders()[pri:0, instance:tests.HeadersAndCookiesTests@f0c8a99]" started-at="2026-06-12T22:00:24 IST" name="testExtractResponseHeaders" finished-at="2026-06-12T22:00:24 IST" duration-ms="141" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testExtractResponseHeaders -->
+        <test-method signature="testReadResponseCookies()[pri:0, instance:tests.HeadersAndCookiesTests@f0c8a99]" started-at="2026-06-12T22:00:24 IST" name="testReadResponseCookies" finished-at="2026-06-12T22:00:24 IST" duration-ms="137" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testReadResponseCookies -->
+        <test-method signature="testSendCookieInRequest()[pri:0, instance:tests.HeadersAndCookiesTests@f0c8a99]" started-at="2026-06-12T22:00:24 IST" name="testSendCookieInRequest" finished-at="2026-06-12T22:00:24 IST" duration-ms="148" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSendCookieInRequest -->
+      </class> <!-- tests.HeadersAndCookiesTests -->
+    </test> <!-- 04 - Headers and Cookies -->
+    <test started-at="2026-06-12T22:00:24 IST" name="05 - Authentication" finished-at="2026-06-12T22:00:25 IST" duration-ms="702">
+      <class name="tests.AuthenticationTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AuthenticationTests@2a265ea9]" started-at="2026-06-12T22:00:24 IST" name="setUp" finished-at="2026-06-12T22:00:24 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testApiKeyAsHeader()[pri:0, instance:tests.AuthenticationTests@2a265ea9]" started-at="2026-06-12T22:00:24 IST" name="testApiKeyAsHeader" finished-at="2026-06-12T22:00:24 IST" duration-ms="136" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testApiKeyAsHeader -->
+        <test-method signature="testApiKeyAsQueryParam()[pri:0, instance:tests.AuthenticationTests@2a265ea9]" started-at="2026-06-12T22:00:24 IST" name="testApiKeyAsQueryParam" finished-at="2026-06-12T22:00:25 IST" duration-ms="153" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testApiKeyAsQueryParam -->
+        <test-method signature="testBasicAuth()[pri:0, instance:tests.AuthenticationTests@2a265ea9]" started-at="2026-06-12T22:00:25 IST" name="testBasicAuth" finished-at="2026-06-12T22:00:25 IST" duration-ms="129" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBasicAuth -->
+        <test-method signature="testBearerTokenAuth()[pri:0, instance:tests.AuthenticationTests@2a265ea9]" started-at="2026-06-12T22:00:25 IST" name="testBearerTokenAuth" finished-at="2026-06-12T22:00:25 IST" duration-ms="141" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBearerTokenAuth -->
+        <test-method signature="testPreemptiveBasicAuth()[pri:0, instance:tests.AuthenticationTests@2a265ea9]" started-at="2026-06-12T22:00:25 IST" name="testPreemptiveBasicAuth" finished-at="2026-06-12T22:00:25 IST" duration-ms="139" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPreemptiveBasicAuth -->
+      </class> <!-- tests.AuthenticationTests -->
+    </test> <!-- 05 - Authentication -->
+    <test started-at="2026-06-12T22:00:25 IST" name="06 - Response Validation" finished-at="2026-06-12T22:00:27 IST" duration-ms="1630">
+      <class name="tests.ResponseValidationTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.ResponseValidationTests@78e4deb0]" started-at="2026-06-12T22:00:25 IST" name="setUp" finished-at="2026-06-12T22:00:25 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testArrayResponseValidation()[pri:0, instance:tests.ResponseValidationTests@78e4deb0]" started-at="2026-06-12T22:00:25 IST" name="testArrayResponseValidation" finished-at="2026-06-12T22:00:25 IST" duration-ms="161" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testArrayResponseValidation -->
+        <test-method signature="testBodyFieldAssertions()[pri:0, instance:tests.ResponseValidationTests@78e4deb0]" started-at="2026-06-12T22:00:25 IST" name="testBodyFieldAssertions" finished-at="2026-06-12T22:00:25 IST" duration-ms="153" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBodyFieldAssertions -->
+        <test-method signature="testContentTypeValidation()[pri:0, instance:tests.ResponseValidationTests@78e4deb0]" started-at="2026-06-12T22:00:25 IST" name="testContentTypeValidation" finished-at="2026-06-12T22:00:26 IST" duration-ms="419" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testContentTypeValidation -->
+        <test-method signature="testNestedFieldValidation()[pri:0, instance:tests.ResponseValidationTests@78e4deb0]" started-at="2026-06-12T22:00:26 IST" name="testNestedFieldValidation" finished-at="2026-06-12T22:00:26 IST" duration-ms="131" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNestedFieldValidation -->
+        <test-method signature="testResponseTime()[pri:0, instance:tests.ResponseValidationTests@78e4deb0]" started-at="2026-06-12T22:00:26 IST" name="testResponseTime" finished-at="2026-06-12T22:00:26 IST" duration-ms="129" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testResponseTime -->
+        <test-method signature="testStatusCodeVariants()[pri:0, instance:tests.ResponseValidationTests@78e4deb0]" started-at="2026-06-12T22:00:26 IST" name="testStatusCodeVariants" finished-at="2026-06-12T22:00:27 IST" duration-ms="632" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testStatusCodeVariants -->
+      </class> <!-- tests.ResponseValidationTests -->
+    </test> <!-- 06 - Response Validation -->
+    <test started-at="2026-06-12T22:00:27 IST" name="07 - JsonPath" finished-at="2026-06-12T22:00:33 IST" duration-ms="6034">
+      <class name="tests.JsonPathTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.JsonPathTests@69e153c5]" started-at="2026-06-12T22:00:27 IST" name="setUp" finished-at="2026-06-12T22:00:27 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testExtractListOfValues()[pri:0, instance:tests.JsonPathTests@69e153c5]" started-at="2026-06-12T22:00:27 IST" name="testExtractListOfValues" finished-at="2026-06-12T22:00:27 IST" duration-ms="151" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testExtractListOfValues -->
+        <test-method signature="testExtractSingleValues()[pri:0, instance:tests.JsonPathTests@69e153c5]" started-at="2026-06-12T22:00:27 IST" name="testExtractSingleValues" finished-at="2026-06-12T22:00:27 IST" duration-ms="147" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testExtractSingleValues -->
+        <test-method signature="testFilterWithGroovyExpression()[pri:0, instance:tests.JsonPathTests@69e153c5]" started-at="2026-06-12T22:00:27 IST" name="testFilterWithGroovyExpression" finished-at="2026-06-12T22:00:27 IST" duration-ms="166" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFilterWithGroovyExpression -->
+        <test-method signature="testJsonPathInThenBlock()[pri:0, instance:tests.JsonPathTests@69e153c5]" started-at="2026-06-12T22:00:27 IST" name="testJsonPathInThenBlock" finished-at="2026-06-12T22:00:32 IST" duration-ms="5223" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testJsonPathInThenBlock -->
+        <test-method signature="testNestedFieldExtraction()[pri:0, instance:tests.JsonPathTests@69e153c5]" started-at="2026-06-12T22:00:32 IST" name="testNestedFieldExtraction" finished-at="2026-06-12T22:00:33 IST" duration-ms="326" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNestedFieldExtraction -->
+        <test-method signature="testStandaloneJsonPath()[pri:0, instance:tests.JsonPathTests@69e153c5]" started-at="2026-06-12T22:00:33 IST" name="testStandaloneJsonPath" finished-at="2026-06-12T22:00:33 IST" duration-ms="18" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testStandaloneJsonPath -->
+      </class> <!-- tests.JsonPathTests -->
+    </test> <!-- 07 - JsonPath -->
+    <test started-at="2026-06-12T22:00:33 IST" name="08 - POJO Serialization" finished-at="2026-06-12T22:00:34 IST" duration-ms="795">
+      <class name="tests.PojoSerializationTests">
+        <test-method signature="testDeserializeNestedPojo()[pri:0, instance:tests.PojoSerializationTests@248e319b]" started-at="2026-06-12T22:00:33 IST" name="testDeserializeNestedPojo" finished-at="2026-06-12T22:00:33 IST" duration-ms="146" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeserializeNestedPojo -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.PojoSerializationTests@248e319b]" started-at="2026-06-12T22:00:33 IST" name="setUp" finished-at="2026-06-12T22:00:33 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testDeserializeResponseIntoPojo()[pri:0, instance:tests.PojoSerializationTests@248e319b]" started-at="2026-06-12T22:00:33 IST" name="testDeserializeResponseIntoPojo" finished-at="2026-06-12T22:00:33 IST" duration-ms="121" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeserializeResponseIntoPojo -->
+        <test-method signature="testManualDeserializationWithObjectMapper()[pri:0, instance:tests.PojoSerializationTests@248e319b]" started-at="2026-06-12T22:00:33 IST" name="testManualDeserializationWithObjectMapper" finished-at="2026-06-12T22:00:33 IST" duration-ms="136" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testManualDeserializationWithObjectMapper -->
+        <test-method signature="testSerializePojoToRequestBody()[pri:0, instance:tests.PojoSerializationTests@248e319b]" started-at="2026-06-12T22:00:33 IST" name="testSerializePojoToRequestBody" finished-at="2026-06-12T22:00:34 IST" duration-ms="391" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSerializePojoToRequestBody -->
+      </class> <!-- tests.PojoSerializationTests -->
+    </test> <!-- 08 - POJO Serialization -->
+    <test started-at="2026-06-12T22:00:34 IST" name="09 - JSON Schema Validation" finished-at="2026-06-12T22:00:35 IST" duration-ms="1702">
+      <class name="tests.JsonSchemaValidationTests">
+        <test-method signature="testPostResponseMatchesSchema()[pri:0, instance:tests.JsonSchemaValidationTests@58cbafc2]" started-at="2026-06-12T22:00:34 IST" name="testPostResponseMatchesSchema" finished-at="2026-06-12T22:00:34 IST" duration-ms="220" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPostResponseMatchesSchema -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.JsonSchemaValidationTests@58cbafc2]" started-at="2026-06-12T22:00:34 IST" name="setUp" finished-at="2026-06-12T22:00:34 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSchemaAndValueAssertionTogether()[pri:0, instance:tests.JsonSchemaValidationTests@58cbafc2]" started-at="2026-06-12T22:00:34 IST" name="testSchemaAndValueAssertionTogether" finished-at="2026-06-12T22:00:34 IST" duration-ms="143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSchemaAndValueAssertionTogether -->
+        <test-method signature="testUserResponseMatchesSchema()[pri:0, instance:tests.JsonSchemaValidationTests@58cbafc2]" started-at="2026-06-12T22:00:34 IST" name="testUserResponseMatchesSchema" finished-at="2026-06-12T22:00:35 IST" duration-ms="1336" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUserResponseMatchesSchema -->
+      </class> <!-- tests.JsonSchemaValidationTests -->
+    </test> <!-- 09 - JSON Schema Validation -->
+    <test started-at="2026-06-12T22:00:35 IST" name="10 - Logging and Filters" finished-at="2026-06-12T22:00:36 IST" duration-ms="1214">
+      <class name="tests.LoggingAndFilterTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoggingAndFilterTests@5149d738]" started-at="2026-06-12T22:00:35 IST" name="setUp" finished-at="2026-06-12T22:00:35 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCaptureLogWithCustomFilter()[pri:0, instance:tests.LoggingAndFilterTests@5149d738]" started-at="2026-06-12T22:00:35 IST" name="testCaptureLogWithCustomFilter" finished-at="2026-06-12T22:00:35 IST" duration-ms="143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCaptureLogWithCustomFilter -->
+        <test-method signature="testLogFullRequest()[pri:0, instance:tests.LoggingAndFilterTests@5149d738]" started-at="2026-06-12T22:00:35 IST" name="testLogFullRequest" finished-at="2026-06-12T22:00:36 IST" duration-ms="327" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogFullRequest -->
+        <test-method signature="testLogFullResponse()[pri:0, instance:tests.LoggingAndFilterTests@5149d738]" started-at="2026-06-12T22:00:36 IST" name="testLogFullResponse" finished-at="2026-06-12T22:00:36 IST" duration-ms="116" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogFullResponse -->
+        <test-method signature="testLogOnlyOnFailure()[pri:0, instance:tests.LoggingAndFilterTests@5149d738]" started-at="2026-06-12T22:00:36 IST" name="testLogOnlyOnFailure" finished-at="2026-06-12T22:00:36 IST" duration-ms="504" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogOnlyOnFailure -->
+        <test-method signature="testSelectiveLogging()[pri:0, instance:tests.LoggingAndFilterTests@5149d738]" started-at="2026-06-12T22:00:36 IST" name="testSelectiveLogging" finished-at="2026-06-12T22:00:36 IST" duration-ms="121" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSelectiveLogging -->
+      </class> <!-- tests.LoggingAndFilterTests -->
+    </test> <!-- 10 - Logging and Filters -->
+    <test started-at="2026-06-12T22:00:36 IST" name="11 - Query and Form Params" finished-at="2026-06-12T22:00:37 IST" duration-ms="903">
+      <class name="tests.QueryAndFormParamTests">
+        <test-method signature="testFormParams()[pri:0, instance:tests.QueryAndFormParamTests@712625fd]" started-at="2026-06-12T22:00:36 IST" name="testFormParams" finished-at="2026-06-12T22:00:37 IST" duration-ms="361" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFormParams -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.QueryAndFormParamTests@712625fd]" started-at="2026-06-12T22:00:36 IST" name="setUp" finished-at="2026-06-12T22:00:36 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testMultiValueQueryParam()[pri:0, instance:tests.QueryAndFormParamTests@712625fd]" started-at="2026-06-12T22:00:37 IST" name="testMultiValueQueryParam" finished-at="2026-06-12T22:00:37 IST" duration-ms="118" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMultiValueQueryParam -->
+        <test-method signature="testMultipleQueryParamsChained()[pri:0, instance:tests.QueryAndFormParamTests@712625fd]" started-at="2026-06-12T22:00:37 IST" name="testMultipleQueryParamsChained" finished-at="2026-06-12T22:00:37 IST" duration-ms="153" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMultipleQueryParamsChained -->
+        <test-method signature="testQueryParamsFromMap()[pri:0, instance:tests.QueryAndFormParamTests@712625fd]" started-at="2026-06-12T22:00:37 IST" name="testQueryParamsFromMap" finished-at="2026-06-12T22:00:37 IST" duration-ms="148" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testQueryParamsFromMap -->
+        <test-method signature="testSingleQueryParam()[pri:0, instance:tests.QueryAndFormParamTests@712625fd]" started-at="2026-06-12T22:00:37 IST" name="testSingleQueryParam" finished-at="2026-06-12T22:00:37 IST" duration-ms="120" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSingleQueryParam -->
+      </class> <!-- tests.QueryAndFormParamTests -->
+    </test> <!-- 11 - Query and Form Params -->
+    <test started-at="2026-06-12T22:00:37 IST" name="12 - Chained Requests" finished-at="2026-06-12T22:00:40 IST" duration-ms="2905">
+      <class name="tests.ChainedRequestsTests">
+        <test-method signature="testCreateThenVerifyPost()[pri:0, instance:tests.ChainedRequestsTests@196a42c3]" started-at="2026-06-12T22:00:37 IST" name="testCreateThenVerifyPost" finished-at="2026-06-12T22:00:38 IST" duration-ms="530" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateThenVerifyPost -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.ChainedRequestsTests@196a42c3]" started-at="2026-06-12T22:00:37 IST" name="setUp" finished-at="2026-06-12T22:00:37 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testExtractAndReuseTokenPattern()[pri:0, instance:tests.ChainedRequestsTests@196a42c3]" started-at="2026-06-12T22:00:38 IST" name="testExtractAndReuseTokenPattern" finished-at="2026-06-12T22:00:38 IST" duration-ms="521" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testExtractAndReuseTokenPattern -->
+        <test-method signature="testFetchPostThenFetchItsAuthor()[pri:0, instance:tests.ChainedRequestsTests@196a42c3]" started-at="2026-06-12T22:00:38 IST" name="testFetchPostThenFetchItsAuthor" finished-at="2026-06-12T22:00:40 IST" duration-ms="1353" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFetchPostThenFetchItsAuthor -->
+        <test-method signature="testThreeHopChain()[pri:0, instance:tests.ChainedRequestsTests@196a42c3]" started-at="2026-06-12T22:00:40 IST" name="testThreeHopChain" finished-at="2026-06-12T22:00:40 IST" duration-ms="500" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testThreeHopChain -->
+      </class> <!-- tests.ChainedRequestsTests -->
+    </test> <!-- 12 - Chained Requests -->
+    <test started-at="2026-06-12T22:00:40 IST" name="13 - Relaxed HTTPS" finished-at="2026-06-12T22:00:41 IST" duration-ms="479">
+      <class name="tests.RelaxedHttpsTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.RelaxedHttpsTests@28261e8e]" started-at="2026-06-12T22:00:40 IST" name="setUp" finished-at="2026-06-12T22:00:40 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testRelaxedHttpsValidation()[pri:0, instance:tests.RelaxedHttpsTests@28261e8e]" started-at="2026-06-12T22:00:40 IST" name="testRelaxedHttpsValidation" finished-at="2026-06-12T22:00:40 IST" duration-ms="128" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRelaxedHttpsValidation -->
+        <test-method signature="testRelaxedHttpsWithTlsProtocol()[pri:0, instance:tests.RelaxedHttpsTests@28261e8e]" started-at="2026-06-12T22:00:40 IST" name="testRelaxedHttpsWithTlsProtocol" finished-at="2026-06-12T22:00:41 IST" duration-ms="232" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRelaxedHttpsWithTlsProtocol -->
+        <test-method signature="testRelaxedHttpsWithUserAgent()[pri:0, instance:tests.RelaxedHttpsTests@28261e8e]" started-at="2026-06-12T22:00:41 IST" name="testRelaxedHttpsWithUserAgent" finished-at="2026-06-12T22:00:41 IST" duration-ms="118" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRelaxedHttpsWithUserAgent -->
+      </class> <!-- tests.RelaxedHttpsTests -->
+    </test> <!-- 13 - Relaxed HTTPS -->
+  </suite> <!-- Rest Assured Practice Suite -->
+</testng-results>
