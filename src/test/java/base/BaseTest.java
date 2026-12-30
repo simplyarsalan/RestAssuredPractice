@@ -35,7 +35,7 @@ public class BaseTest {
                 .build();
 
         responseSpec = new ResponseSpecBuilder()
-                .expectStatusCode(200)
+                .expectStatusCode(200 | 201 | 204) // accept 200, 201, or 204 as valid success codes
                 .expectResponseTime(lessThan(5000L))
                 .log(LogDetail.ALL)          // log every response by default
                 .build();

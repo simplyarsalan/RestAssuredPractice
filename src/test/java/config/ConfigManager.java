@@ -13,15 +13,18 @@ public class ConfigManager {
     private static final Properties PROPERTIES = new Properties();
 
     static {
+        String env      = System.getProperty("env", "default");
+        String fileName = env.equals("default") ? "config.properties" : "config-" + env + ".properties";
+
         try (InputStream is = ConfigManager.class
                 .getClassLoader()
-                .getResourceAsStream("config.properties")) {
+                .getResourceAsStream(fileName)) {
             if (is == null) {
-                throw new RuntimeException("config.properties not found on classpath");
+                throw new RuntimeException(fileName + " not found on classpath");
             }
             PROPERTIES.load(is);
         } catch (IOException e) {
-            throw new RuntimeException("Failed to load config.properties", e);
+            throw new RuntimeException("Failed to load " + fileName, e);
         }
     }
 
